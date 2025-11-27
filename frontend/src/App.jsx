@@ -525,7 +525,7 @@ export default function App() {
               <input
                 value={ip}
                 onChange={(e) => setIp(e.target.value)}
-                placeholder="54.37.245.51"
+                placeholder="5.135.143.217"
                 style={styles.input}
                 onFocus={(e) => e.target.style.borderColor = '#f97316'}
                 onBlur={(e) => e.target.style.borderColor = darkTheme ? '#475569' : '#cbd5e1'}
@@ -537,7 +537,7 @@ export default function App() {
               <input
                 value={port}
                 onChange={(e) => setPort(e.target.value)}
-                placeholder="27045"
+                placeholder="27035"
                 style={styles.input}
                 onFocus={(e) => e.target.style.borderColor = '#f97316'}
                 onBlur={(e) => e.target.style.borderColor = darkTheme ? '#475569' : '#cbd5e1'}
