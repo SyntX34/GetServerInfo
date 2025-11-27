@@ -4,8 +4,8 @@ import { RefreshCcw, User, Users, MapPin, Server, Eye, EyeOff, Sun, Moon, Award,
 export default function App() {
   const [data, setData] = useState(null);
   const [loading, setLoading] = useState(false);
-  const [ip, setIp] = useState("54.37.245.51");
-  const [port, setPort] = useState("27045");
+  const [ip, setIp] = useState("5.135.143.217");
+  const [port, setPort] = useState("27035");
   const [rconPassword, setRconPassword] = useState("");
   const [showPassword, setShowPassword] = useState(false);
   const [darkTheme, setDarkTheme] = useState(true);
