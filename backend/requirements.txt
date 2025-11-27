@@ -1,0 +1,4 @@
+flask
+flask-cors
+python-a2s
+rcon
